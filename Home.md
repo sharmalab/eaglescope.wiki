@@ -14,6 +14,6 @@ _**vis-config.json**_ The ```vis-config.json``` file specifies information about
 
 Modify the configuration file to fit your demands.
 
-Running
+### Running
 Run node ```npm run dev``` to get the application server started. Goto [http://localhost:1234](http://localhost:1234) to see your dashboard.
 
