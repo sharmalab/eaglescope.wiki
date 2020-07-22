@@ -1,5 +1,7 @@
 # vis-config.json
 
+<br />
+
 The ```vis-config.json``` file is the main configuration file for Datascope, in which users modify the different values of properties to change and set the entire dashboard. There are 4 properties:
 
 1. _**DATA_RESOURCE_URL**_ The ```DATA_RESOURCE_URL``` **property** specifies information about the data resource URL. The system will fetch data from this URL. [Detial](#data_resource_url-property) 
@@ -10,32 +12,47 @@ The ```vis-config.json``` file is the main configuration file for Datascope, in 
 
 4. _**VISUALIZATION_VIEW_CONFIGURATION**_ The ```VISUALIZATION_VIEW_CONFIGURATION``` **property** specify the type of visualization components that will display on the main view panel. [Detial](#visualization_view_configuration-property) 
 
-### DATA_RESOURCE_URL _property_
-The following is an example of **DATA_RESOURCE_URL** _property_ in vis-config.json file:
+<br />
 
-**Example:**
+### DATA_RESOURCE_URL _property_
+**TYPE: __String__**  _"https://data_resource_url/api?query=dataset"_
+
+The URL of data resource that is used to query data set to provide datascope's data.
+ 
+**Example of _DATA_RESOURCE_URL_** in vis-config.json file:
+
 ```json property
 "DATA_RESOURCE_URL":"http://xxx.xxx.xxx.xxx/api?query=dataset" // reading data resource from "http://xxx.xxx.xxx.xxx/api?query=dataset"
 ```
+<br />
 
 ### UNIT_OF_GRID_VIEW _property_
-The following is an example of **UNIT_OF_GRID_VIEW** _property_ in vis-config.json file:
+**TYPE:_Array_** _[horizontal unit in pixel, verical unit in pixel]_
 
-**Example:**
+datascope layout is based on grid system. This property is used to set the basic unit of the dashboard's grid system in pixel. The default values of unit are 200px.
+
+<img src="https://github.com/sharmalab/eaglescope/blob/develop/docs/unit.png" width="850">
+
+
+**Example of _UNIT_OF_GRID_VIEW_** in vis-config.json file:
+
 ```json property
-"UNIT_OF_GRID_VIEW": [250,200] // 250px per unit in the width of components, 200px per unit in the height of compnents
+"UNIT_OF_GRID_VIEW": [200,200] // 200px per unit in the width of components, 200px per unit in the height of compnents
 ```
+<br />
 
 ### MARGIN_OF_GRID_VIEW _property_
 **TYPE:** Array [vertical margin, horizontal margin]
 
-is used to create space around components on the dashboard, you have full control over the vertical(top-bottom) and horizontal(left-right) margins in pixel. 
-The following is an example of **MARGIN_OF_GRID_VIEW** _property_ in vis-config.json file:
+is used to create space around components on the dashboard, you have full control over the vertical(top-bottom) and horizontal(left-right) margins in pixel.
 
-**Example:**
+<img src="https://github.com/sharmalab/eaglescope/blob/develop/docs/margin.png" width="850">
+
+**Example of _MARGIN_OF_GRID_VIEW_ in vis-config.json file:**
 ```json property
 "MARGIN_OF_GRID_VIEW": [20, 10] // vartical margin between two components are 20px, horizontal margin between two components are 10px
 ```
+<br />
 
 ### VISUALIZATION_VIEW_CONFIGURATION _property_
 The following is an example of **VISUALIZATION_VIEW_CONFIGURATION** _property_ in vis-config.json file:
