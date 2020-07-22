@@ -12,24 +12,32 @@ The ```vis-config.json``` file is the main configuration file for Datascope, in 
 
 ### DATA_RESOURCE_URL _property_
 The following is an example of **DATA_RESOURCE_URL** _property_ in vis-config.json file:
+
+**Example:**
 ```json property
-"DATA_RESOURCE_URL":"http://144.30.2.201/"
+"DATA_RESOURCE_URL":"http://xxx.xxx.xxx.xxx/api?query=dataset" // reading data resource from "http://xxx.xxx.xxx.xxx/api?query=dataset"
 ```
 
 ### UNIT_OF_GRID_VIEW _property_
 The following is an example of **UNIT_OF_GRID_VIEW** _property_ in vis-config.json file:
+
+**Example:**
 ```json property
-"UNIT_OF_GRID_VIEW": [200,200]
+"UNIT_OF_GRID_VIEW": [250,200] // 250px per unit in the width of components, 200px per unit in the height of compnents
 ```
 
 ### MARGIN_OF_GRID_VIEW _property_
 The following is an example of **MARGIN_OF_GRID_VIEW** _property_ in vis-config.json file:
+
+**Example:**
 ```json property
-"MARGIN_OF_GRID_VIEW": [10, 10]
+"MARGIN_OF_GRID_VIEW": [20, 10] // vartical margin between two components are 20px, horizontal margin between two components are 10px
 ```
 
 ### VISUALIZATION_VIEW_CONFIGURATION _property_
 The following is an example of **VISUALIZATION_VIEW_CONFIGURATION** _property_ in vis-config.json file:
+
+**Example:**
 ```json property
 "VISUALIZATION_VIEW_CONFIGURATION": [
         {
