@@ -27,6 +27,9 @@ The following is an example of **UNIT_OF_GRID_VIEW** _property_ in vis-config.js
 ```
 
 ### MARGIN_OF_GRID_VIEW _property_
+**TYPE:** Array [vertical margin, horizontal margin]
+
+is used to create space around components on the dashboard, you have full control over the vertical(top-bottom) and horizontal(left-right) margins in pixel. 
 The following is an example of **MARGIN_OF_GRID_VIEW** _property_ in vis-config.json file:
 
 **Example:**
