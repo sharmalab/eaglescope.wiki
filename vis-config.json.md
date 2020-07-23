@@ -55,19 +55,19 @@ is used to create space around components on the dashboard, you have full contro
 <br />
 
 ### VISUALIZATION_VIEW_CONFIGURATION _property_
-The following is an example of **VISUALIZATION_VIEW_CONFIGURATION** _property_ in vis-config.json file:
+Specify the type of visualization components that will display on the main view panel. For details, go to [VISUALIZATION_VIEW_CONFIGURATION](https://github.com/sharmalab/eaglescope/wiki/configure-'VISUALIZATION_VIEW_CONFIGURATION'-property)
 
-**Example:**
+**Example of _VISUALIZATION_VIEW_CONFIGURATION_ in vis-config.json file:**
 ```json property
 "VISUALIZATION_VIEW_CONFIGURATION": [
         {
-          "id": "Collection",
-          "title": "Collection",
-          "description": "Showing the number of patients in Collection",
-          "chartType": "PIE_CHART",
-          "fields":{"x":"collection"},
-          "size": [1, 1],
-          "priority": 50
+          "id": "Collection", // component id should be unique in VISUALIZATION_VIEW_CONFIGURATION property
+          "title": "Collection", // title text will display on conpoment panel's head.
+          "description": "Showing the number of patients in Collection", // description text will show up when user hover on panel's head.
+          "chartType": "PIE_CHART", // visual type
+          "fields":{"x":"collection"}, // what fields will be used to visualize
+          "size": [1, 1], // the size of panel, in which will be 200px x 200px
+          "priority": 50 // the priority in all component panel. The component has the hgih priority will show up on top-left. 
         },
         {
           "id": "tnm_stage_count",
